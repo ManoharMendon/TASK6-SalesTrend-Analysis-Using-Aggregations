@@ -42,3 +42,5 @@ Note: Order Date is stored as text and needs conversion for date operations.
     Identify peak months and slow months in sales
     Determine best-selling categories per month
     Trigger automation ensures real-time updates to the summary table
+
+Detailed info is in sales_result.pdf
